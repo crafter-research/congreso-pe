@@ -1,0 +1,18 @@
+{
+  "pl": "00004-2026-2031-CD",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 411625,
+      "fecha": "2026-08-05",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "PROYECTO DE LEY-00004-2026-2031-CD.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDExNjI1/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "950a2d65319246d0405ba955f83b850c851312c060d6c2c4e601eaceeee14e50",
+      "chars": 9,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}
