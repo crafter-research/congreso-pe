@@ -1,0 +1,18 @@
+{
+  "pl": "00030-2026-2031-CD",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 412443,
+      "fecha": "2026-08-13",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "PROYECTO DE LEY-00030-2026-2031-CD.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEyNDQz/pdf",
+      "method": "vision_ocr_8p",
+      "sha256": "67309132a931a894a538f42f4c330be23ade560639cbe5ec7651975ff93324dc",
+      "chars": 15870,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}
