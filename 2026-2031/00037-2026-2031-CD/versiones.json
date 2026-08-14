@@ -1,0 +1,18 @@
+{
+  "pl": "00037-2026-2031-CD",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 412457,
+      "fecha": "2026-08-14",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "PROYECTO DE LEY- 00037-2026-2031-CD.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEyNDU3/pdf",
+      "method": "pdftotext",
+      "sha256": "022eafa327e181bd378664bf9b5694de79a7b2c774c14654ab63a9dd01ab4ce9",
+      "chars": 48202,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}
