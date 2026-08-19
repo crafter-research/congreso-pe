@@ -1,0 +1,18 @@
+{
+  "pl": "00005-2026-2031-S",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 412685,
+      "fecha": "2026-08-19",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "PRLS 00005-S.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEyNjg1/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "8540add673e7ec74768668fe5bfec171eec812bb325164efa1bf4a67d0030377",
+      "chars": 7,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}
