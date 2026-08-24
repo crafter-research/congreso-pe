@@ -1,0 +1,18 @@
+{
+  "pl": "00090-2026-2031-CD",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 412901,
+      "fecha": "2026-08-24",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "PROYECTO DE LEY-00090-2026-2031-CD.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDEyOTAx/pdf",
+      "method": "pdftotext",
+      "sha256": "4a7c7e01dd2e7d1ec58aa69b36484cc823e135c92c3b7b907fe175effb922e22",
+      "chars": 20328,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}
