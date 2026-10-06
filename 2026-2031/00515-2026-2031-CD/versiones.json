@@ -1,0 +1,18 @@
+{
+  "pl": "00515-2026-2031-CD",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 414778,
+      "fecha": "2026-10-06",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "PL-00515-2026-2031-CD.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0Nzc4/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "958fe970807798dc15ab0b63c526b4366e1bf3037d57eda00932ade10e3cca76",
+      "chars": 9,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}
