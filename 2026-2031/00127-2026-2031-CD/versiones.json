@@ -13,6 +13,18 @@
       "sha256": "d5320eca16a2d1a201e9490e50bfac0c895f97bcc8e86e4cc817cbb94b07cd25",
       "chars": 33772,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 415256,
+      "fecha": "2026-10-15",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "STD - Sistema de Trámite Documentario.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1MjU2/pdf",
+      "method": "pdftotext",
+      "sha256": "b9fc4acdd9b90c8c1c11e713f92636749599725b3b84a08f1d6d6954b3122561",
+      "chars": 3207,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
