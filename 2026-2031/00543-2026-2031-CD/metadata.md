@@ -7,10 +7,10 @@
 - **Autor principal:** Fernandez Nina, Nery Rodolfo
 - **Comisiones:** Comisión Justicia y Derechos Humanos
 - **Presentación:** 2026-10-07
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-10-07
-- **Archivo SPLey:** [415010](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1MDEw/pdf) (`PL-00543-2026-2031-CD.pdf`)
-- **Método de extracción:** `pdf_scanned_no_ocr`
-- **PDF SHA-256:** `3d64eed6c3b6f6dbc25c725cc3b5ef070be0c62e3341310699825d1db973f33f`
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-10-28
+- **Archivo SPLey:** [416489](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NDg5/pdf) (`PL-00004-2026-2031-CD - (MAY).pdf`)
+- **Método de extracción:** `pdftotext`
+- **PDF SHA-256:** `8ba9cafc9ffd20117f880c24e927a39c564c6716fb6feb5b38ee8bfe6e8549ec`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/543
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00543-2026-2031-CD#cambios
