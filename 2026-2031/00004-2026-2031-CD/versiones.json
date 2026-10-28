@@ -13,6 +13,18 @@
       "sha256": "950a2d65319246d0405ba955f83b850c851312c060d6c2c4e601eaceeee14e50",
       "chars": 9,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 416488,
+      "fecha": "2026-10-28",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-00004-2026-2031-CD - (MAY).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NDg4/pdf",
+      "method": "pdftotext",
+      "sha256": "8ba9cafc9ffd20117f880c24e927a39c564c6716fb6feb5b38ee8bfe6e8549ec",
+      "chars": 126347,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
