@@ -7,10 +7,10 @@
 - **Autor principal:** Silupú Inga, María Luisa
 - **Comisiones:** Comisión Modernización de la Gestión del Estado y Contraloría
 - **Presentación:** 2026-09-01
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-01
-- **Archivo SPLey:** [413589](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNTg5/pdf) (`PL-00103-2026-2031-CD.pdf`)
-- **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `e1705c9fcd6e0935a18d2840da6b67c3b3f210d481b7b9ec25aef54650698b65`
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-11-03
+- **Archivo SPLey:** [415805](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1ODA1/pdf) (`CAPTURA 2.pdf`)
+- **Método de extracción:** `pdf_scanned_no_ocr`
+- **PDF SHA-256:** `58bba7a63d23d94f2bae118211166d9a3f443ccd38096c46f9f6b411567e7f97`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/103
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00103-2026-2031-CD#cambios

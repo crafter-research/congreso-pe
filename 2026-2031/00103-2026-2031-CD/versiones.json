@@ -13,6 +13,18 @@
       "sha256": "e1705c9fcd6e0935a18d2840da6b67c3b3f210d481b7b9ec25aef54650698b65",
       "chars": 28189,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 415805,
+      "fecha": "2026-11-03",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "CAPTURA 2.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1ODA1/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "58bba7a63d23d94f2bae118211166d9a3f443ccd38096c46f9f6b411567e7f97",
+      "chars": 1,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
