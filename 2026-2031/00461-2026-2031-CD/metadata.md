@@ -7,10 +7,10 @@
 - **Autor principal:** No especificado
 - **Comisiones:** Sin comisión registrada
 - **Presentación:** 2026-09-30
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-30
-- **Archivo SPLey:** [414551](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0NTUx/pdf) (`PL-00461-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-11-10
+- **Archivo SPLey:** [416048](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2MDQ4/pdf) (`PL-00461 (MAY).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `e447cdc2a07cbea0d310c1f78ec5d38f677eb6ab844ec77fea652ad7390354b9`
+- **PDF SHA-256:** `c50a6c8ede0b158bd16d324fdb11db22008965301d45cfc5d390cbb7f2588813`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/461
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00461-2026-2031-CD#cambios
