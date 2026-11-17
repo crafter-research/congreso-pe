@@ -1,0 +1,6 @@
+# 00027-2026-2031-S
+
+> Versión: Texto inicial / Diputados · Fecha SPLey: 2026-11-17 · Archivo: `416440` · SHA-256: `c57cab7daae48f77`
+
+## ART:UNICO · Artículo Único
+Artículo único. Modificación del artículo 41 del Reglamento del Senado Se modifica el artículo 41 del Reglamento del Senado, en los siguientes términos: "Artículo 41. Principios y límites parlamentarios en la conformación de las comisiones En la conformación de las comisiones se procura aplicar los principios de pluralidad, proporcionalidad y especialidad en la materia. La distribución de las mesas directivas de las comisiones y el número de integrantes de estos órganos parlamentarios respeta preferentemente la proporcionalidad de los grupos parlamentarios que componen el Senado, de acuerdo con lo que determine la Junta de Portavoces. La distribución de los senadores en las comisiones se racionaliza de modo que ningún senador pertenezca a más de tres comisiones ni a menos de una comisión ordinaria, exceptuando de esta regla a los miembros de la Mesa Directiva. Está exenta de esta regla la participación en comisiones protocolares, ceremoniales y especiales. Lo dispuesto en el párrafo precedente no aplica para la Comisión Bicameral de Presupuesto y de la Cuenta General de la República, la cual se rige por las disposiciones del Reglamento del ." II. 2.1.
