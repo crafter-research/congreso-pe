@@ -13,6 +13,18 @@
       "sha256": "0a848118e4d5ea491843a3f7a3479a83c234acb2cb4369c4fd096ee6620726f4",
       "chars": 8,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 416886,
+      "fecha": "2026-11-27",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-213 (ACTA).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODg2/pdf",
+      "method": "pdftotext",
+      "sha256": "858bf2d736c60aa49342d6e52c5e00b07bb66e779896f1c26c9d3fd673b23f2f",
+      "chars": 19704,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
