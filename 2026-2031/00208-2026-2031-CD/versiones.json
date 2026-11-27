@@ -13,6 +13,18 @@
       "sha256": "a9e5287aa77dc328496dd734706d68cb8b643a5ddd24a0b8a81648c4d8f800d7",
       "chars": 62997,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 416875,
+      "fecha": "2026-11-27",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-169 Y 208 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODc1/pdf",
+      "method": "pdftotext",
+      "sha256": "3ea9b60e9ac57129e4aff04086f9c42be1e725f823556419fb7b653c65cd48ef",
+      "chars": 139147,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
