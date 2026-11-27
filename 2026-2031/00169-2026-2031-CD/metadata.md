@@ -7,10 +7,10 @@
 - **Autor principal:** Yonz Nuñez, Mady Verónica
 - **Comisiones:** Comisión Defensa Nacional y Orden Interno
 - **Presentación:** 2026-09-09
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-09
-- **Archivo SPLey:** [413767](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNzY3/pdf) (`PL-00169-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-11-27
+- **Archivo SPLey:** [416868](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODY4/pdf) (`PL-169 Y 208 (U).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `8555cecc9c83fa123864560ce9196c8a453b674f2044e6c63f4d33297eb4b439`
+- **PDF SHA-256:** `3ea9b60e9ac57129e4aff04086f9c42be1e725f823556419fb7b653c65cd48ef`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/169
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00169-2026-2031-CD#cambios
