@@ -13,6 +13,18 @@
       "sha256": "67309132a931a894a538f42f4c330be23ade560639cbe5ec7651975ff93324dc",
       "chars": 15870,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 416883,
+      "fecha": "2026-11-27",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-30 (MAY).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2ODgz/pdf",
+      "method": "pdftotext",
+      "sha256": "e7dd722e56d83161d3cacbdff90658f096731cc92d56b865d3a4d3719e16e862",
+      "chars": 69762,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
