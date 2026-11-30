@@ -7,10 +7,10 @@
 - **Autor principal:** No especificado
 - **Comisiones:** Comisión Infraestructura, Vivienda y Transportes
 - **Presentación:** 2026-09-15
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-15
-- **Archivo SPLey:** [413891](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzODkx/pdf) (`PL-00235-2026-2031-CD - ACTUALIZADA.pdf`)
-- **Método de extracción:** `pdf_scanned_no_ocr`
-- **PDF SHA-256:** `a590be336529eaf32b2fc788cb0e3ca7837181ccf9f1ce6ba0ad1f7f435a204a`
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-11-30
+- **Archivo SPLey:** [416943](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2OTQz/pdf) (`PL-235 (MAY).pdf`)
+- **Método de extracción:** `pdftotext`
+- **PDF SHA-256:** `089742575e9cc6bda6cca53c0f714eec59464f2348075f21392c6ad3cf79a620`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/235
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00235-2026-2031-CD#cambios
