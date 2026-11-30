@@ -13,6 +13,18 @@
       "sha256": "386524e9b6bbf03cea08e3f3f03b0d4c0c1f32f1062fff9a4f5a56989bb82316",
       "chars": 56830,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 416942,
+      "fecha": "2026-11-30",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-188 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2OTQy/pdf",
+      "method": "pdftotext",
+      "sha256": "4871ed0880aeee9b541175e058d0cab91ff81ef873e8924fc7dc942136d2a931",
+      "chars": 72725,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
