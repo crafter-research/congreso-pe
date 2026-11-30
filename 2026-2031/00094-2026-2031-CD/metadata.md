@@ -7,10 +7,10 @@
 - **Autor principal:** De Paz Lancho, Leo Miguel
 - **Comisiones:** Comisión Justicia y Derechos Humanos
 - **Presentación:** 2026-08-27
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-08-27
-- **Archivo SPLey:** [413424](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNDI0/pdf) (`PL-00094-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-11-30
+- **Archivo SPLey:** [416935](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2OTM1/pdf) (`PL-94-480 Y 559 (MAY).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `8d9ce78ba43e997e4d03d22c10755b8c81e51af347369ddd482bd9b63f8ddc40`
+- **PDF SHA-256:** `7a5e561e95458e95a817abe150bee55527435380fa4b5349bbd26041e3a0c52d`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/94
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00094-2026-2031-CD#cambios
