@@ -13,6 +13,18 @@
       "sha256": "854e69299d89888a13598263c748d6d5b03e17d729939ae2db8cf97fd5295071",
       "chars": 31199,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 416975,
+      "fecha": "2026-12-01",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-00112 (MAY).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2OTc1/pdf",
+      "method": "pdftotext",
+      "sha256": "b58c63be58536556413a1659bfae18c38f0ab115a1ac307b195f13f3a616f4da",
+      "chars": 50569,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
