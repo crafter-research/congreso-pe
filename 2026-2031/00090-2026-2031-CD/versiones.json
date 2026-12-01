@@ -13,6 +13,18 @@
       "sha256": "4a7c7e01dd2e7d1ec58aa69b36484cc823e135c92c3b7b907fe175effb922e22",
       "chars": 20328,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417019,
+      "fecha": "2026-12-01",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-090 (MAY).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MDE5/pdf",
+      "method": "pdftotext",
+      "sha256": "30a0299987cd759eb63cb270a0f172246b399dcca21530fce55e6a386b75b616",
+      "chars": 46933,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }

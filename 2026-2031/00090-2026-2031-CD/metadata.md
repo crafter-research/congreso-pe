@@ -7,10 +7,10 @@
 - **Autor principal:** Yonz Nuñez, Mady Verónica
 - **Comisiones:** Comisión Economía, Banca, Finanzas e Inteligencia Financiera
 - **Presentación:** 2026-08-24
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-08-24
-- **Archivo SPLey:** [412901](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEyOTAx/pdf) (`PROYECTO DE LEY-00090-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-01
+- **Archivo SPLey:** [417019](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MDE5/pdf) (`PL-090 (MAY).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `4a7c7e01dd2e7d1ec58aa69b36484cc823e135c92c3b7b907fe175effb922e22`
+- **PDF SHA-256:** `30a0299987cd759eb63cb270a0f172246b399dcca21530fce55e6a386b75b616`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/90
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00090-2026-2031-CD#cambios
