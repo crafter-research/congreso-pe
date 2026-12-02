@@ -13,6 +13,18 @@
       "sha256": "9768ef9c7af0e98f3b18bd8e9745f9c6e29bfff6f31e9b8ce97783461f64e064",
       "chars": 5,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417101,
+      "fecha": "2026-12-02",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-544 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MTAx/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "cd2cb22494ebf322bf249ce70782f72f0bfc32b11a50a3b20e58a6b903b933a8",
+      "chars": 20,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
