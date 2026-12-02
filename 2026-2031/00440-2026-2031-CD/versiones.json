@@ -13,6 +13,18 @@
       "sha256": "78fd66b998d97830d03f20d3aa3693b0133ac277a8c859c3f20de65352a17df5",
       "chars": 26824,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417102,
+      "fecha": "2026-12-02",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL N° 00440 Y 00542 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MTAy/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "79310d97fc8e3dfd0a4830c9d126fe4824fe8d1aad7da82df7091199a84d3bae",
+      "chars": 32,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
