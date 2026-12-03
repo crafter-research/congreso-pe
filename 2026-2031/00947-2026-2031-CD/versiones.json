@@ -13,6 +13,18 @@
       "sha256": "6af5d772f5e3dc9f649f994b5c32498300e03848b9064ab9d71eb1ce941ccfe7",
       "chars": 40000,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417114,
+      "fecha": "2026-12-03",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL N° 00065 Y 00947  (MAY).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MTE0/pdf",
+      "method": "pdftotext",
+      "sha256": "6aa93ffeba74aa0add225d87f05407a90731a618a703aac6c017ff1dd034f7ed",
+      "chars": 124996,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
