@@ -7,10 +7,10 @@
 - **Autor principal:** Masco Cáceres, Luis Aurelio
 - **Comisiones:** Comisión Infraestructura, Vivienda y Transportes
 - **Presentación:** 2026-10-06
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-10-06
-- **Archivo SPLey:** [414778](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0Nzc4/pdf) (`PL-00515-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-03
+- **Archivo SPLey:** [417170](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MTcw/pdf) (`PL-515 (DISPENSA DE ACTA).pdf`)
 - **Método de extracción:** `pdf_scanned_no_ocr`
-- **PDF SHA-256:** `958fe970807798dc15ab0b63c526b4366e1bf3037d57eda00932ade10e3cca76`
+- **PDF SHA-256:** `44c8fac79695bc628110a56aad5789f4ccfbeddc04817fde6e58bd1d86748ceb`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/515
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00515-2026-2031-CD#cambios

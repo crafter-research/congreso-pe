@@ -13,6 +13,18 @@
       "sha256": "958fe970807798dc15ab0b63c526b4366e1bf3037d57eda00932ade10e3cca76",
       "chars": 9,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417170,
+      "fecha": "2026-12-03",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-515 (DISPENSA DE ACTA).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MTcw/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "44c8fac79695bc628110a56aad5789f4ccfbeddc04817fde6e58bd1d86748ceb",
+      "chars": 1,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
