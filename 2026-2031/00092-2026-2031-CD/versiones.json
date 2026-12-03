@@ -13,6 +13,18 @@
       "sha256": "52d00f2f55637e589898822811775fa7fb9fe14367e4bc1f52a7f514145d7c8d",
       "chars": 12,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417182,
+      "fecha": "2026-12-03",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL N° 00092 Y 00413 (MAY).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MTgy/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "72b06e41bc7d0e9e10d83c3b46089094a32ed1e90cd130f25fdbccb2231c8199",
+      "chars": 46,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }

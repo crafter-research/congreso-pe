@@ -7,10 +7,10 @@
 - **Autor principal:** Meneses Crispin, Ángel Renato
 - **Comisiones:** Comisión Educación, Cultura y Deporte
 - **Presentación:** 2026-08-26
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-08-26
-- **Archivo SPLey:** [413328](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzMzI4/pdf) (`PL-00092-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-03
+- **Archivo SPLey:** [417182](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MTgy/pdf) (`PL N° 00092 Y 00413 (MAY).pdf`)
 - **Método de extracción:** `pdf_scanned_no_ocr`
-- **PDF SHA-256:** `52d00f2f55637e589898822811775fa7fb9fe14367e4bc1f52a7f514145d7c8d`
+- **PDF SHA-256:** `72b06e41bc7d0e9e10d83c3b46089094a32ed1e90cd130f25fdbccb2231c8199`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/92
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00092-2026-2031-CD#cambios
