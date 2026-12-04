@@ -13,6 +13,18 @@
       "sha256": "36a6c8ec9c3a79b6437f1b24387096f78a0927112ebc737d851b94ffe2b93067",
       "chars": 29960,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417276,
+      "fecha": "2026-12-04",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL 153 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Mjc2/pdf",
+      "method": "pdftotext",
+      "sha256": "d388d82550e61bcd6a35bf495afccd28251a5d2a5e4c25503e63fce142167c74",
+      "chars": 71052,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
