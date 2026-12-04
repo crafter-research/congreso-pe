@@ -13,6 +13,18 @@
       "sha256": "78af0d6a0ec18b17d50e5b6d593b8020b6bd86d101aca5ac4a70032ddecc607f",
       "chars": 19,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417312,
+      "fecha": "2026-12-04",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-532 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MzEy/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "6ff07ab1122340aecdf852eb72efc319b680053252f58ba8496b301bb1cb3f8a",
+      "chars": 34,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
