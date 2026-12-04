@@ -13,6 +13,18 @@
       "sha256": "e4d79cc3eca16e81bc175c400ac1153b92d066add8649ed11b2577e005e3a301",
       "chars": 49,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417263,
+      "fecha": "2026-12-04",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-171 Y 420 (MAY).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MjYz/pdf",
+      "method": "pdftotext",
+      "sha256": "bba5f7130ca15508b0b8e7eda721215c362535d643b0970ba7d252c6004e0514",
+      "chars": 88927,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
