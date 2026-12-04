@@ -13,6 +13,18 @@
       "sha256": "8ada4b1ec0b23f199a5352ed5d52cd4dddc12994c3a4d937048e314b18af8efa",
       "chars": 10,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417280,
+      "fecha": "2026-12-04",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL N° 00111 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Mjgw/pdf",
+      "method": "pdftotext",
+      "sha256": "be584fd15d8231b0b1320edad4a9accb1b0161bb080318fd789db52ab37b72bf",
+      "chars": 77618,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
