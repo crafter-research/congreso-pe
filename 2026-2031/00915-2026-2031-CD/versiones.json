@@ -13,6 +13,18 @@
       "sha256": "9e1309b71465f480b064d8a0d8351c5707ffdfc3e2e7de928692bbf9dc86e405",
       "chars": 58334,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417410,
+      "fecha": "2026-12-07",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL N° 00099, 00134, 00211 Y 00915  (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NDEw/pdf",
+      "method": "pdftotext",
+      "sha256": "e6bba8de4e97d8b24067ad39a4033cdd77615753bb25410ce890c2c454484857",
+      "chars": 197802,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }

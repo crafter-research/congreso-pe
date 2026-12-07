@@ -7,10 +7,10 @@
 - **Autor principal:** Cabrera Nieto, Juan César
 - **Comisiones:** Comisión Defensa Nacional y Orden Interno
 - **Presentación:** 2026-11-23
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-11-23
-- **Archivo SPLey:** [416638](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NjM4/pdf) (`PL-00915-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-07
+- **Archivo SPLey:** [417410](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NDEw/pdf) (`PL N° 00099, 00134, 00211 Y 00915  (U).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `9e1309b71465f480b064d8a0d8351c5707ffdfc3e2e7de928692bbf9dc86e405`
+- **PDF SHA-256:** `e6bba8de4e97d8b24067ad39a4033cdd77615753bb25410ce890c2c454484857`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/915
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00915-2026-2031-CD#cambios
