@@ -7,10 +7,10 @@
 - **Autor principal:** Ambrosio Domínguez, Yuli Liliana
 - **Comisiones:** Comisión Salud
 - **Presentación:** 2026-09-10
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-10
-- **Archivo SPLey:** [413790](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNzkw/pdf) (`PL-00190-2026-2031-CD.pdf`)
-- **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `bc4dadd58fbd2a455cc0f81e8ce298d937087da6ea657ab92194b95531b5720c`
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-07
+- **Archivo SPLey:** [417365](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MzY1/pdf) (`PL N° 00190  (U).pdf`)
+- **Método de extracción:** `pdf_scanned_no_ocr`
+- **PDF SHA-256:** `89df079988aea89e832d39cff7432089bd79f2c28ab32acb6a8c8c5864ab4db8`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/190
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00190-2026-2031-CD#cambios
