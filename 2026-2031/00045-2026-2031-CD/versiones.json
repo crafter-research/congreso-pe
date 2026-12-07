@@ -13,6 +13,18 @@
       "sha256": "dd9ff34af25599b49dba200f55f7baa27695f3f2966a561fb0be6de2642ca8b3",
       "chars": 52213,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417554,
+      "fecha": "2026-12-07",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "Dict. PL 45 - Com. Salud.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NTU0/pdf",
+      "method": "vision_ocr_8p",
+      "sha256": "af089ec5822e4028832c99aab8ad58d7cb1b028462a14b35989cde815f440669",
+      "chars": 30920,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
