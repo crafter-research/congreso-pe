@@ -7,10 +7,10 @@
 - **Autor principal:** Yonz Nuñez, Mady Verónica
 - **Comisiones:** Comisión Defensa Nacional y Orden Interno, Comisión Justicia y Derechos Humanos
 - **Presentación:** 2026-08-31
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-08-31
-- **Archivo SPLey:** [413577](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNTc3/pdf) (`PL-00099-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-07
+- **Archivo SPLey:** [417374](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Mzc0/pdf) (`PL N° 00099, 00134, 00211 Y 00915  (U).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `8c29bf9a37767e788380c3763557572e19b315d4c7921d00244fe7bc30045c6d`
+- **PDF SHA-256:** `e6bba8de4e97d8b24067ad39a4033cdd77615753bb25410ce890c2c454484857`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/99
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00099-2026-2031-CD#cambios
