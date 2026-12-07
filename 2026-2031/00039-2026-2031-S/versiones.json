@@ -1,0 +1,18 @@
+{
+  "pl": "00039-2026-2031-S",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 417446,
+      "fecha": "2026-12-07",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "PRLS 00039-2026-2031-S.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NDQ2/pdf",
+      "method": "pdftotext",
+      "sha256": "6945271f3f7ce5148a78ce86df91266999299f61545bec75aff5166bfcc0077c",
+      "chars": 15318,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}

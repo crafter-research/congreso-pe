@@ -1,0 +1,12 @@
+# 00039-2026-2031-S
+
+> Versión: Texto inicial / Diputados · Fecha SPLey: 2026-12-07 · Archivo: `417446` · SHA-256: `6945271f3f7ce514`
+
+## ART:1 · Artículo 1
+Artículo 1.- Objeto de la Ley La presente Resolución Legislativa tiene por objeto modificar el artículo 204 del Reglamento del Senado respecto al procedimiento de remoción de altos funcionarios por falta grave o causa grave, fortaleciendo la función parlamentaria de control político y mejorando los procedimientos parlamentarios vigentes.
+
+## ART:2 · Artículo 2
+Artículo 2.- Modificación del artículo 204 de la Resolución Legislativa N.° 006-20252026- CR que aprueba el Reglamento del Senado Modifíquese el artículo 204 del Reglamento del Senado, aprobado mediante la Resolución Legislativa N.° 006-2025-2026-CR, en los siguientes términos:
+
+## ART:204 · Artículo 204
+Artículo 204. Remoción de altos funcionarios por falta grave o causa grave La remoción de los altos funcionarios del Estado prevista en la Constitución Política del Perú para el defensor del pueblo, el contralor general de la República, los directores del Banco Central de Reserva del Perú y los miembros de la Junta Nacional de Justicia se rige por las normas establecidas en la Constitución Política del Perú y en el presente reglamento. senado.congreso.gob.pe Central Telefónica: 311-7777 GRUPO PARLAMENTARIO DE JUNTOS POR EL PERÚ Se promueve este procedimiento cuando alguno de los funcionarios mencionados incurre en falta grave, o tratándose de los miembros de la Junta Nacional de Justicia, en causa grave. La remoción de los altos funcionarios se realiza respetando el principio de razonabilidad y en el marco de las garantías del debido proceso. El procedimiento parlamentario se desarrolla conforme a las siguientes reglas: a) Se inicia a instancia de una denuncia de la misma institución pública a la que pertenece el funcionario público o, en su defecto, por denuncia formulada por un Senador de la República. b) La denuncia se presenta por escrito ante la Especiales y debe estar acompañada de los medios probatorios pertinentes. c) La comisión tiene un plazo máximo de treinta días hábiles para evaluar la denuncia, requerir los correspondientes descargos al denunciado y actuar los medios probatorios presentados por el denunciante o actuar de oficio otros medios probatorios. Evalúa lo actuado y emite su informe dentro del plazo precedentemente señalado. senado.congreso.gob.pe Central Telefónica: 311-7777 GRUPO PARLAMENTARIO DE JUNTOS POR EL PERÚ
