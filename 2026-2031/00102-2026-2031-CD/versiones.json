@@ -13,6 +13,18 @@
       "sha256": "51151f73f8f387830c80016ff4ae23b8ebfde833e1a97649399b4001bb9a491e",
       "chars": 35043,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417594,
+      "fecha": "2026-12-09",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL 102 Y 415 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NTk0/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "3293f31379b90e6e706a722a10302885bec33392bc06cffec077cfd18f19569c",
+      "chars": 21,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
