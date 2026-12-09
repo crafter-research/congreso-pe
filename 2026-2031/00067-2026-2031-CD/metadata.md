@@ -7,10 +7,10 @@
 - **Autor principal:** Barbarán Reyes, Rosangella Andrea
 - **Comisiones:** Comisión Defensa Nacional y Orden Interno, Comisión Economía, Banca, Finanzas e Inteligencia Financiera
 - **Presentación:** 2026-08-20
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-08-20
-- **Archivo SPLey:** [412713](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEyNzEz/pdf) (`PROYECTO DE LEY-00067-2026-2031-CD.pdf`)
-- **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `1da5ccab2f06f033988e4f5f73e0cb64a350012cec477b0d650d22d279e3056a`
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-09
+- **Archivo SPLey:** [417593](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NTkz/pdf) (`PL-67 (MAY).pdf`)
+- **Método de extracción:** `pdf_scanned_no_ocr`
+- **PDF SHA-256:** `6d9021c9d91d8bbe5dd1da2641241ce0702de27eded6281644be44a90205adce`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/67
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00067-2026-2031-CD#cambios
