@@ -7,10 +7,10 @@
 - **Autor principal:** Zunini Yerren, Ernesto Alonzo
 - **Comisiones:** Comisión Defensa Nacional y Orden Interno
 - **Presentación:** 2026-09-22
-- **Etapa de este commit:** Dictamen (`dictamen`)
-- **Fecha de este documento en SPLey:** 2026-12-04
-- **Archivo SPLey:** [417263](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MjYz/pdf) (`PL-171 Y 420 (MAY).pdf`)
+- **Etapa de este commit:** Texto sustitutorio (`sustitutorio`)
+- **Fecha de este documento en SPLey:** 2026-12-09
+- **Archivo SPLey:** [417601](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NjAx/pdf) (`TS PL 171.pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `bba5f7130ca15508b0b8e7eda721215c362535d643b0970ba7d252c6004e0514`
+- **PDF SHA-256:** `a7a1720908e8c6aa5f46888355a5591d06df6572657e415f1a9c8fc15cf6c40e`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/420
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00420-2026-2031-CD#cambios
