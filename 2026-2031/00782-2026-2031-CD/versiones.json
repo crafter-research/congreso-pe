@@ -13,6 +13,18 @@
       "sha256": "b26b3ae814989ee7af7da148af5e099136f0b760d5804d45d827f06ce90e0a0a",
       "chars": 24092,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417588,
+      "fecha": "2026-12-09",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL N° 00134 Y 00782 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NTg4/pdf",
+      "method": "pdftotext",
+      "sha256": "2b7ca4303133f3832e0d9249b99e9bf07efd2308945d4e0f8d19ff6eaa607087",
+      "chars": 105272,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
