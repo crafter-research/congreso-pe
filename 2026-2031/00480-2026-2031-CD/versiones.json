@@ -25,6 +25,18 @@
       "sha256": "7a5e561e95458e95a817abe150bee55527435380fa4b5349bbd26041e3a0c52d",
       "chars": 99281,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417689,
+      "fecha": "2026-12-10",
+      "stage": "sustitutorio",
+      "stage_label": "Texto sustitutorio",
+      "nombre": "TS PL 94.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Njg5/pdf",
+      "method": "pdftotext",
+      "sha256": "486ea612f2c6ded6570de092f69f22e23e2365322e7f8e12d4604c3750ac9d1c",
+      "chars": 8917,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
