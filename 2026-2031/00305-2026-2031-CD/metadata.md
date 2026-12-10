@@ -7,10 +7,10 @@
 - **Autor principal:** No especificado
 - **Comisiones:** Comisión Producción, Comercio Exterior y Turismo
 - **Presentación:** 2026-09-17
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-17
-- **Archivo SPLey:** [414047](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0MDQ3/pdf) (`PL-00305-2026-2031-CD-ACTUALIZADA.pdf`)
-- **Método de extracción:** `pdf_scanned_no_ocr`
-- **PDF SHA-256:** `573413bfc07a3afddc96149198f0d40cc51c4644013396e31782b6f152b2549a`
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-10
+- **Archivo SPLey:** [417688](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Njg4/pdf) (`PL-305 (ACTA).pdf`)
+- **Método de extracción:** `pdftotext`
+- **PDF SHA-256:** `89c46336ea0726f98d18e575a5967cb77ffdf0f158eb63457aa2bc421986be1e`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/305
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00305-2026-2031-CD#cambios
