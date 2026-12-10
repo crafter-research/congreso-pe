@@ -7,10 +7,10 @@
 - **Autor principal:** Revilla Villanueva, César Manuel
 - **Comisiones:** Comisión Salud, Comisión Trabajo y Seguridad Social
 - **Presentación:** 2026-09-07
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-07
-- **Archivo SPLey:** [413710](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNzEw/pdf) (`PL-00150-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-10
+- **Archivo SPLey:** [417636](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NjM2/pdf) (`PL-150 Y 238 (U).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `ad15cc6b97fa579355757b103aa25868257593b42f1fca7fb19e1a1fe615ce13`
+- **PDF SHA-256:** `b559ee307bb625595d31c25c37b7286845fc8ae6e6e77a581cf8a0eb2fa0f62d`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/150
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00150-2026-2031-CD#cambios

@@ -13,6 +13,18 @@
       "sha256": "ad15cc6b97fa579355757b103aa25868257593b42f1fca7fb19e1a1fe615ce13",
       "chars": 24625,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417636,
+      "fecha": "2026-12-10",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-150 Y 238 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NjM2/pdf",
+      "method": "pdftotext",
+      "sha256": "b559ee307bb625595d31c25c37b7286845fc8ae6e6e77a581cf8a0eb2fa0f62d",
+      "chars": 80491,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
