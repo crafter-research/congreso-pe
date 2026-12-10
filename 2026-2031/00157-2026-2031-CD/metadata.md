@@ -7,10 +7,10 @@
 - **Autor principal:** Castro Cruz, Javier Alejandro
 - **Comisiones:** Comisión Trabajo y Seguridad Social
 - **Presentación:** 2026-09-08
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-08
-- **Archivo SPLey:** [413737](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzNzM3/pdf) (`PL-00157-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-10
+- **Archivo SPLey:** [417670](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Njcw/pdf) (`PL N° 00157 (U).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `42eea66bfe01e787f665215e839c1fee3f47875622c2c62be51f30a00c01e9fc`
+- **PDF SHA-256:** `cbef49589509c3de7f3513066f1dfc210eab659218ca9bb6a7b933670eb81aba`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/157
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00157-2026-2031-CD#cambios
