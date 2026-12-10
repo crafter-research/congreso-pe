@@ -1,0 +1,18 @@
+{
+  "pl": "01091-2026-2031-CD",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 417677,
+      "fecha": "2026-12-10",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "PROPOSICIÓN DE RESOLUCIÓN LEGISLATIVA 01091-2026-2031-CD.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Njc3/pdf",
+      "method": "pdftotext",
+      "sha256": "77d0483d4e7ee25a1289c599f57c2cfd58b8b68b11215bb5871e02fffc606236",
+      "chars": 1233,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}
