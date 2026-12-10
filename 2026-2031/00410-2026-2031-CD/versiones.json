@@ -13,6 +13,18 @@
       "sha256": "c8765c552ab02f4263d49ef5d0027cebb1c4efc13ac39604adbda8079a5873b8",
       "chars": 48034,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417671,
+      "fecha": "2026-12-10",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-410 (MAY).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Njcx/pdf",
+      "method": "pdftotext",
+      "sha256": "63267a9b161bff74ac3d1eb112f6eb77e4201316816142913bf3ab7e1543f1bc",
+      "chars": 161449,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
