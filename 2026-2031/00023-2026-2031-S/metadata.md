@@ -7,10 +7,10 @@
 - **Autor principal:** No especificado
 - **Comisiones:** Comisión de Justicia y Derechos Humanos
 - **Presentación:** 2026-11-17
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-11-17
-- **Archivo SPLey:** [416400](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NDAw/pdf) (`PL 00023-2026-2031-S.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-10
+- **Archivo SPLey:** [417656](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NjU2/pdf) (`PL 00023-2026-2031-S.pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `0723218bb5723b773ce9c82ca4819daf43ce1d660134dc86a1dac53dbfb89d9d`
+- **PDF SHA-256:** `27e4a1e31594ea10f8d9834b8fda8fbe9945bfafecb0bd5e395eb3791632136e`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/senado/expediente/2026/23
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00023-2026-2031-S#cambios
