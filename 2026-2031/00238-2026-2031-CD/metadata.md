@@ -7,10 +7,10 @@
 - **Autor principal:** Domínguez Herrera, Carlos Alberto
 - **Comisiones:** Comisión Trabajo y Seguridad Social
 - **Presentación:** 2026-09-15
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-15
-- **Archivo SPLey:** [413896](https://api.congreso.gob.pe/spley-portal-service/archivo/NDEzODk2/pdf) (`PL-00238-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-10
+- **Archivo SPLey:** [417639](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NjM5/pdf) (`PL-150 Y 238 (U).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `fe41850995e6645036cec0d6cda411034db0ff733bad6faffbb6a833491754dd`
+- **PDF SHA-256:** `b559ee307bb625595d31c25c37b7286845fc8ae6e6e77a581cf8a0eb2fa0f62d`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/238
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00238-2026-2031-CD#cambios
