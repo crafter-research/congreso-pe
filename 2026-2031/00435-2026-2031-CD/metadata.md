@@ -7,10 +7,10 @@
 - **Autor principal:** Paucara Paxi, Carmela
 - **Comisiones:** Comisión Medio Ambiente y Sostenibilidad
 - **Presentación:** 2026-09-25
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-25
-- **Archivo SPLey:** [414501](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0NTAx/pdf) (`PL-00435-2026-2031-CD.pdf`)
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-10
+- **Archivo SPLey:** [417713](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NzEz/pdf) (`PL N° 0435 (ACLARACIÓN).pdf`)
 - **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `aaca131b9f477daecaf9eabd61cb6558e5d6614ee1eff78d401679599fa30b13`
+- **PDF SHA-256:** `09e2c7ca555961ac86619220902a4744ef9a987fe83176fd6a1608b103833952`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/435
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00435-2026-2031-CD#cambios

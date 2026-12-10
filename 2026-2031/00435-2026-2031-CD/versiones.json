@@ -13,6 +13,18 @@
       "sha256": "aaca131b9f477daecaf9eabd61cb6558e5d6614ee1eff78d401679599fa30b13",
       "chars": 61970,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417713,
+      "fecha": "2026-12-10",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL N° 0435 (ACLARACIÓN).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NzEz/pdf",
+      "method": "pdftotext",
+      "sha256": "09e2c7ca555961ac86619220902a4744ef9a987fe83176fd6a1608b103833952",
+      "chars": 1869,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
