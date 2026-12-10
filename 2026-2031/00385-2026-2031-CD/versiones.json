@@ -13,6 +13,18 @@
       "sha256": "29011d99206b1e850864ae6b953c44ed1bc3737fe94b04de1cd5818df8c6453f",
       "chars": 11,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417697,
+      "fecha": "2026-12-10",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL N° 00385 (U).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Njk3/pdf",
+      "method": "pdftotext",
+      "sha256": "5122c62f807e23299452a37041523d4812d216ac0d67524e3609606bddd26726",
+      "chars": 95586,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
