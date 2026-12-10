@@ -13,6 +13,18 @@
       "sha256": "d0bc7c4e49eeead1c3818f9dcba7ea35af72412fcb05b75ffe058245e8d0b27f",
       "chars": 13,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417692,
+      "fecha": "2026-12-10",
+      "stage": "dictamen",
+      "stage_label": "Dictamen",
+      "nombre": "PL-371 (ACTA).pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Njky/pdf",
+      "method": "pdftotext",
+      "sha256": "89c46336ea0726f98d18e575a5967cb77ffdf0f158eb63457aa2bc421986be1e",
+      "chars": 42238,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }

@@ -7,10 +7,10 @@
 - **Autor principal:** No especificado
 - **Comisiones:** Comisión Desarrollo Agrario, Comisión Producción, Comercio Exterior y Turismo
 - **Presentación:** 2026-09-18
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-09-18
-- **Archivo SPLey:** [414196](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE0MTk2/pdf) (`PL-00371-2026-2031-CD-ACTUALIZADA.pdf`)
-- **Método de extracción:** `pdf_scanned_no_ocr`
-- **PDF SHA-256:** `d0bc7c4e49eeead1c3818f9dcba7ea35af72412fcb05b75ffe058245e8d0b27f`
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-10
+- **Archivo SPLey:** [417692](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3Njky/pdf) (`PL-371 (ACTA).pdf`)
+- **Método de extracción:** `pdftotext`
+- **PDF SHA-256:** `89c46336ea0726f98d18e575a5967cb77ffdf0f158eb63457aa2bc421986be1e`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/371
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00371-2026-2031-CD#cambios
