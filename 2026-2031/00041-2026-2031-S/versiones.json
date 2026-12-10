@@ -1,0 +1,18 @@
+{
+  "pl": "00041-2026-2031-S",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 417641,
+      "fecha": "2026-12-10",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "PL 00041-2026-2031-S.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NjQx/pdf",
+      "method": "pdftotext",
+      "sha256": "41998ab8b7c8e5d944b15cc091ce242af900f1d4f5d0883de1f67a3aa5753794",
+      "chars": 1988,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}
