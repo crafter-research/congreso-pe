@@ -25,6 +25,18 @@
       "sha256": "1737e1cc95d3d48006702e1ab78301038d4d223ecfab64a562cfc3334003a481",
       "chars": 48773,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417929,
+      "fecha": "2026-12-12",
+      "stage": "sustitutorio",
+      "stage_label": "Texto sustitutorio",
+      "nombre": "TS PL 40-2026-2031-S.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTI5/pdf",
+      "method": "pdftotext",
+      "sha256": "dffdbcdb42afbb337e5d3de7341e3d215b012306bdf6cf89ab661a34ec5a30bd",
+      "chars": 70347,
+      "poppler": "pdftotext version 26.08.0"
     }
   ]
 }
