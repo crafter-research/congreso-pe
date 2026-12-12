@@ -1,0 +1,18 @@
+{
+  "pl": "00007-2026-2031-CR",
+  "period": "2026-2031",
+  "versions": [
+    {
+      "archivo_id": 417935,
+      "fecha": "2026-12-12",
+      "stage": "original",
+      "stage_label": "Texto inicial / Diputados",
+      "nombre": "seguimiento-adjunto-7213-2026-12-12-15-38-17-532-29689.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTM1/pdf",
+      "method": "vision_ocr_2p",
+      "sha256": "40bc292ceb0fd875c22ac45374b445fdb624171c87db0e7ff0ad10e12b150613",
+      "chars": 1628,
+      "poppler": "pdftotext version 26.08.0"
+    }
+  ]
+}
