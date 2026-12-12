@@ -7,10 +7,10 @@
 - **Autor principal:** No especificado
 - **Comisiones:** Sin comisión registrada
 - **Presentación:** 2026-12-10
-- **Etapa de este commit:** Texto inicial / Diputados (`original`)
-- **Fecha de este documento en SPLey:** 2026-12-10
-- **Archivo SPLey:** [417654](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NjU0/pdf) (`PL 00045-2026-2031-S.pdf`)
-- **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `4836369ddf68ac4530643b5e475571860fc27e225ee620c4fc1676a0286a2126`
+- **Etapa de este commit:** Dictamen (`dictamen`)
+- **Fecha de este documento en SPLey:** 2026-12-12
+- **Archivo SPLey:** [417924](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTI0/pdf) (`PL 00045-2026-2031-S (U).pdf`)
+- **Método de extracción:** `pdf_scanned_no_ocr`
+- **PDF SHA-256:** `f069b3d561eddd2a4c644b1a5ceda84fe623e43a4b41a9160983e73c051bf8d8`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/senado/expediente/2026/45
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00045-2026-2031-S#cambios
