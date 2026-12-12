@@ -7,10 +7,10 @@
 - **Autor principal:** No especificado
 - **Comisiones:** Sin comisión registrada
 - **Presentación:** 2026-12-07
-- **Etapa de este commit:** Texto sustitutorio (`sustitutorio`)
+- **Etapa de este commit:** Autógrafa (`autografa`)
 - **Fecha de este documento en SPLey:** 2026-12-12
-- **Archivo SPLey:** [417929](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTI5/pdf) (`TS PL 40-2026-2031-S.pdf`)
-- **Método de extracción:** `pdftotext`
-- **PDF SHA-256:** `dffdbcdb42afbb337e5d3de7341e3d215b012306bdf6cf89ab661a34ec5a30bd`
+- **Archivo SPLey:** [417936](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTM2/pdf) (`seguimiento-adjunto-7216-2026-12-12-17-58-38-932-94816.pdf`)
+- **Método de extracción:** `vision_ocr_24p`
+- **PDF SHA-256:** `add9572e7691adab82b5dd4c11eac315e1036bddcd78cbea9c095a25dc1f0811`
 - **Portal oficial:** https://wb2server.congreso.gob.pe/spley-portal/#/senado/expediente/2026/40
 - **Observatorio leyes-pe:** https://leyes-pe.crafter.ing/congreso?pl=00040-2026-2031-S#cambios
