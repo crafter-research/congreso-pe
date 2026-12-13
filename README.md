@@ -17,13 +17,13 @@
 
 | Expediente | Cámara | Estado | Observaciones | Historial Git | Seguimiento |
 | --- | --- | --- | --- | --- | --- |
-| `00006-2026-2031-CR` | Congreso | EN COMISIÓN | 2 abiertas | [1 vers.](2026-2031/00006-2026-2031-CR/) | [Ver en web](https://leyes-pe.crafter.ing/congreso?pl=00006-2026-2031-CR#cambios) |
-| `00019-2026-2031-CD` | Diputados | EN DEBATE - PLENO | 1 abiertas | [2 vers.](2026-2031/00019-2026-2031-CD/) | [Ver en web](https://leyes-pe.crafter.ing/congreso?pl=00019-2026-2031-CD#cambios) |
-| `00040-2026-2031-S` | Senado | AUTÓGRAFA | 4 vigentes en autógrafa, 2 corregidas | [4 vers.](2026-2031/00040-2026-2031-S/) | [Ver en web](https://leyes-pe.crafter.ing/congreso?pl=00040-2026-2031-S#cambios) |
-| `00077-2026-2031-CD` | Diputados | APROBADO | 2 abiertas | [2 vers.](2026-2031/00077-2026-2031-CD/) | [Ver en web](https://leyes-pe.crafter.ing/congreso?pl=00077-2026-2031-CD#cambios) |
-| `00184-2026-2031-CD` | Diputados | CON DICTAMEN | 2 abiertas | [2 vers.](2026-2031/00184-2026-2031-CD/) | [Ver en web](https://leyes-pe.crafter.ing/congreso?pl=00184-2026-2031-CD#cambios) |
-| `00410-2026-2031-CD` | Diputados | CON DICTAMEN | 1 abiertas | [2 vers.](2026-2031/00410-2026-2031-CD/) | [Ver en web](https://leyes-pe.crafter.ing/congreso?pl=00410-2026-2031-CD#cambios) |
-| `00721-2026-2031-CD` | Diputados | CON DICTAMEN | 4 abiertas | [1 vers.](2026-2031/00721-2026-2031-CD/) | [Ver en web](https://leyes-pe.crafter.ing/congreso?pl=00721-2026-2031-CD#cambios) |
+| `00006-2026-2031-CR` | Congreso | EN COMISIÓN | 2 abiertas | [1 vers.](2026-2031/00006-2026-2031-CR/) | [Ver issue](https://github.com/crafter-research/congreso-pe/issues/1) |
+| `00019-2026-2031-CD` | Diputados | EN DEBATE - PLENO | 1 abiertas | [2 vers.](2026-2031/00019-2026-2031-CD/) | [Ver issue](https://github.com/crafter-research/congreso-pe/issues/2) |
+| `00040-2026-2031-S` | Senado | AUTÓGRAFA | 4 vigentes en autógrafa, 2 corregidas | [4 vers.](2026-2031/00040-2026-2031-S/) | [Ver issue](https://github.com/crafter-research/congreso-pe/issues/3) |
+| `00077-2026-2031-CD` | Diputados | APROBADO | 2 abiertas | [2 vers.](2026-2031/00077-2026-2031-CD/) | [Ver issue](https://github.com/crafter-research/congreso-pe/issues/4) |
+| `00184-2026-2031-CD` | Diputados | CON DICTAMEN | 2 abiertas | [2 vers.](2026-2031/00184-2026-2031-CD/) | [Ver issue](https://github.com/crafter-research/congreso-pe/issues/5) |
+| `00410-2026-2031-CD` | Diputados | CON DICTAMEN | 1 abiertas | [2 vers.](2026-2031/00410-2026-2031-CD/) | [Ver issue](https://github.com/crafter-research/congreso-pe/issues/6) |
+| `00721-2026-2031-CD` | Diputados | CON DICTAMEN | 4 abiertas | [1 vers.](2026-2031/00721-2026-2031-CD/) | [Ver issue](https://github.com/crafter-research/congreso-pe/issues/7) |
 
 ## Estructura del repositorio
 
