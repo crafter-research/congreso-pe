@@ -3,7 +3,7 @@
 > **Historial Git automático de proyectos de ley del Congreso bicameral del Perú (2026-2031).**
 > `leyes-pe` investiga y verifica en Lean 4. `congreso-pe` versiona cada PDF oficial como commit y notifica cambios.
 
-**102 expedientes versionados** (`185` commits oficiales) · **17 observaciones verificadas** en **7 expedientes** · **12 comparaciones Antes vs. Después** · corte `2026-12-13`
+**102 expedientes versionados** (`186` commits oficiales) · **17 observaciones verificadas** en **7 expedientes** · **12 comparaciones Antes vs. Después** · corte `2026-12-13`
 
 [Explorar Antes vs. Después](https://leyes-pe.crafter.ing/congreso#cambios) · [Motor Lean 4 (`leyes-pe`)](https://github.com/crafter-research/leyes-pe) · [Bóveda Markdown (`/vault`)](https://leyes-pe.crafter.ing/vault) · [RSS](https://leyes-pe.crafter.ing/congreso/feed.xml)
 
