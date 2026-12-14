@@ -13,6 +13,18 @@
       "sha256": "41998ab8b7c8e5d944b15cc091ce242af900f1d4f5d0883de1f67a3aa5753794",
       "chars": 1988,
       "poppler": "pdftotext version 26.08.0"
+    },
+    {
+      "archivo_id": 417953,
+      "fecha": "2026-12-14",
+      "stage": "autografa",
+      "stage_label": "Autógrafa",
+      "nombre": "seguimiento-adjunto-7231-2026-12-14-15-20-10-117-55245.pdf",
+      "pdf_url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTUz/pdf",
+      "method": "pdf_scanned_no_ocr",
+      "sha256": "9d03bc7e5c235930af410d05a645d145d5f4f01904c55ed10ad15c352eaac27c",
+      "chars": 55,
+      "poppler": "pdftotext version 26.01.0"
     }
   ]
 }
